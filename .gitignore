@@ -1,0 +1,21 @@
+# Ignore the entire data directory
+data/
+
+# Ignore all CSV files anywhere in the project
+*.csv
+
+# Ignore log files
+*.log
+
+# Ignore temporary files created by the editor
+*~
+*.swp
+# Ignore compiled Python files
+__pycache__/*.py[cod]
+*.py[cod]   
+*.pyo
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Ignore virtual environment directories
+venv/
+env/
